@@ -1,0 +1,169 @@
+/* Mise en page */
+
+/* Palettes de couleurs */
+:root {
+  /* Palette de l’INRAE */
+  --color-inrae: #00a3a6;
+  --color-inrae-dark: #008c8e;
+  --color-inrae-light: #66c1bf;
+  --color-inrae-slate: #275662;
+
+  /* Palette d’Okabe-Ito */
+  --vermillion: #d55e00;
+  --orange: #e69f00;
+  --yellow: #f0e442;
+  --green: #009e73;
+  --sky-blue: #56b4e9;
+  --blue: #0072b2;
+  --purple: #cc79a7;
+  --white: #ffffff;
+  --black: #000000;
+}
+
+/* Couleurs */
+.vermillion {
+  color: var(--vermillion);
+}
+.orange {
+  color: var(--orange);
+}
+.yellow {
+  color: var(--yellow);
+}
+.green {
+  color: var(--green);
+}
+.sky-blue {
+  color: var(--sky-blue);
+}
+.blue {
+  color: var(--blue);
+}
+.purple {
+  color: var(--purple);
+}
+.white {
+  color: var(--white);
+}
+.black {
+  color: var(--black);
+}
+
+/* Police d’écriture */
+.reveal {
+  color: var(--color-inrae-slate);
+  --r-main-font: sans-serif;
+  --r-heading-font: inherit;
+  --r-heading-font-weight: 600;
+  --r-heading-text-transform: none;
+}
+
+
+
+/* Éléments d’un transparent */
+
+/* Titre d’un transparent */
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4,
+.reveal h5,
+.reveal h6 {
+  color: var(--color-inrae-dark);
+  text-transform: none;
+}
+
+/* Bloc mettant en valeur le dernier fragment */
+.highlight-last {
+  color: gray;
+}
+.highlight-last .current-fragment {
+  color: var(--orange);
+}
+
+/* Bloc de couleur */
+.color-block {
+  position: absolute;
+  right: 0px;
+  bottom: 50px;
+}
+
+/* Bloc de références */
+.refs {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 1px solid #dddddd;
+  font-size: 24px;
+  color: #7a7a7a;
+  position: absolute;
+  width: 100%;
+  bottom: -40px;
+  left: 0;
+}
+
+.reveal a {
+  color: var(--color-inrae);
+}
+.reveal a:hover {
+  color: var(--color-inrae-dark);
+}
+
+
+
+/* Transparents spécifiques */
+
+/* Logos du transparent de titre */
+.logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 80px;
+  width: 100%;
+}
+
+.logos img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 80px;
+  width: auto;
+  height: auto;
+}
+
+.logos .inrae {
+  max-width: 120px;
+}
+.logos .agroparistech {
+  max-width: 160px;
+}
+.logos .mnhn-mh {
+  max-width: 200px;
+}
+
+/* Transparent de nouvelle section */
+.reveal .title-slide {
+  background-color: var(--color-inrae) !important;
+}
+.reveal .title-slide h1 {
+  color: var(--white) !important;
+}
+.reveal:has(section.present[data-visibility="uncounted"],
+            section#title-slide.present) .slide-number {
+  display: none !important;
+}
+
+.reveal section.level1 {
+  text-align: center;
+}
+.reveal section.level1 h1 {
+  color: var(--color-inrae);
+}
+
+/* Transparent de bibliographie */
+#refs {
+  font-size: 22px;
+}
+#ref-doussonlysHowSharedPedigrees2026 {
+  font-weight: bold;
+}
