@@ -63,7 +63,7 @@ h1, h2, h3 {
     border-bottom: 1px solid var(--link-light);
 }
 
-div {
+section {
     scroll-margin-top: 60px;
 }
 
@@ -130,4 +130,16 @@ a:hover {
         max-width: 120px;
         max-height: 60px;
     }
+}
+
+div.quarto-post .thumbnail {
+    flex-basis: 20%;
+}
+
+div.quarto-post .body {
+    flex-basis: 50%;
+}
+
+div.quarto-post .metadata {
+    flex-basis: 30%;
 }

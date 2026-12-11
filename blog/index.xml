@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>G. Dousson Lys</title>
+<link>http://gaspard.doussonlys.fr/blog/</link>
+<atom:link href="http://gaspard.doussonlys.fr/blog/index.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Wed, 11 Nov 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>Annealed vs. quenched genealogies.</title>
+  <dc:creator>Gaspard Dousson Lys</dc:creator>
+  <link>http://gaspard.doussonlys.fr/blog/posts/shared_pedigree/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><img src="http://gaspard.doussonlys.fr/blog/posts/shared_pedigree/_media/video.gif" style="width: 100%; height: auto; display: block;" alt="Animation"></p>
+<p><img src="https://latex.codecogs.com/png.latex?X_i"> the allele at a given locus in individual <img src="https://latex.codecogs.com/png.latex?i"></p>
+<p>consider a single mutation at this locus</p>
+<p>look at <img src="https://latex.codecogs.com/png.latex?f"> the allele frequency</p>
+<p>in usual WF (and Cannings) <img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7BE%7D%5BX_i%20%7C%20X_%7Bi-1%7D,%20%5Cldots,%20X_1%5D%20=%20%5Cmathbf%7BE%7D%5BX_i%5D"> since all genealogies are independent, but not once a fixed biparental pedigree is chosen</p>
+<p>do the math, animate it, and cite refs</p>
+<p><span class="citation" data-cites="tyukinQuenchedLimitsCoalescents2015">Tyukin (2015)</span></p>
+<section id="references" class="level3">
+<h3 class="anchored" data-anchor-id="references">References</h3>
+<p>All animations were made using <a href="https://docs.manim.community">Manim</a>. Pedigrees were generated using the simulator of Dousson Lys <em>et al.</em> (2026), which is available on <a href="https://github.com/gdoussonlys/admixture_on_a_fixed_pedigree">GitHub</a>.</p>
+<p>In addition to the following readings, many reflections presented here originates from inspiring discussions with Coailinn Egan and Lucas Rey.</p>
+<div id="refs" class="references csl-bib-body hanging-indent">
+<div id="ref-tyukinQuenchedLimitsCoalescents2015" class="csl-entry">
+Tyukin, Andrey. 2015. <span>“Quenched Limits of Coalescents in Fixed Pedigrees.”</span> <em>Johannes-Gutenberg Universität Mainz (Master’s Thesis)</em>.
+</div>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <guid>http://gaspard.doussonlys.fr/blog/posts/shared_pedigree/</guid>
+  <pubDate>Wed, 11 Nov 2026 23:00:00 GMT</pubDate>
+  <media:content url="http://gaspard.doussonlys.fr/blog/posts/shared_pedigree/_media/cover.gif" medium="image" type="image/gif"/>
+</item>
+</channel>
+</rss>
