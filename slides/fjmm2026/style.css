@@ -58,6 +58,11 @@
   --r-heading-text-transform: none;
 }
 
+/* Transitions */
+.reveal .slides section .fragment {
+  transition: none !important;
+}
+
 
 
 /* Éléments d’un transparent */

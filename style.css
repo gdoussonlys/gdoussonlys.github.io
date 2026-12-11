@@ -88,6 +88,7 @@ a:hover {
     color: var(--link-light) !important;
 }
 
+/*
 .about-entity img {
     filter:
         grayscale(80%)
@@ -96,6 +97,7 @@ a:hover {
         brightness(105%);
     mix-blend-mode: multiply;
 }
+*/
 
 .logos {
     border-top: 1px solid var(--rule) !important;
