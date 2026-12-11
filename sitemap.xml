@@ -1,15 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://gaspard.doussonlys.fr/blog/index.html</loc>
-    <lastmod>2026-11-20T19:28:49.405Z</lastmod>
-  </url>
-  <url>
     <loc>http://gaspard.doussonlys.fr/index.html</loc>
     <lastmod>2026-12-11T10:33:06.881Z</lastmod>
-  </url>
-  <url>
-    <loc>http://gaspard.doussonlys.fr/blog/posts/shared_pedigree/index.html</loc>
-    <lastmod>2026-11-22T18:04:20.113Z</lastmod>
   </url>
 </urlset>
